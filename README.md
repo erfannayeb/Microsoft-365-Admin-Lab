@@ -1,5 +1,9 @@
 # Microsoft 365 Admin Lab
 
+![Microsoft 365](https://img.shields.io/badge/Microsoft%20365-Admin%20Center-D83B01?style=flat-square&logo=microsoft&logoColor=white) ![Entra ID](https://img.shields.io/badge/Entra%20ID-MFA-0078D4?style=flat-square) ![Exchange](https://img.shields.io/badge/Exchange-Online-0072C6?style=flat-square) ![Teams](https://img.shields.io/badge/Teams-Admin-6264A7?style=flat-square) ![SharePoint](https://img.shields.io/badge/SharePoint-Online-038387?style=flat-square)
+
+**Portfolio:** [Windows Server & AD Lab](https://github.com/erfannayeb/Enterprise-Windows-Server-Active-Directory-Lab) · **Microsoft 365 Admin Lab** · [IT Helpdesk Ticketing Lab](https://github.com/erfannayeb/IT-Helpdesk-Ticketing-Lab) · [SIEM Homelab (Wazuh)](https://github.com/erfannayeb/Homelab-SIEM-Wazuh)
+
 A hands-on Microsoft 365 administration project covering the five core admin areas required in junior IT support and IT administrator roles. All tasks were completed in a live Microsoft 365 trial tenant (corp.local) using the real admin portals — M365 Admin Center, Microsoft Entra ID, Teams Admin Center, and SharePoint Admin Center.
 
 ---
@@ -128,3 +132,15 @@ A hands-on Microsoft 365 administration project covering the five core admin are
 
 - [IT Helpdesk Ticketing Lab](https://github.com/erfannayeb/IT-Helpdesk-Ticketing-Lab) — Jira Service Management helpdesk simulation with 10 documented tickets
 - [Enterprise Windows Server & Active Directory Lab](https://github.com/erfannayeb/Enterprise-Windows-Server-Active-Directory-Lab) — pfSense, Windows Server 2022, AD, GPOs, VLANs
+
+---
+
+## More from my portfolio
+
+| Project | Focus |
+|---|---|
+| [Windows Server & AD Lab](https://github.com/erfannayeb/Enterprise-Windows-Server-Active-Directory-Lab) | pfSense, Windows Server 2022, Active Directory, GPO, VLANs, OpenVPN |
+| [IT Helpdesk Ticketing Lab](https://github.com/erfannayeb/IT-Helpdesk-Ticketing-Lab) | Jira Service Management, ITIL ticket lifecycle, SLAs |
+| [SIEM Homelab (Wazuh)](https://github.com/erfannayeb/Homelab-SIEM-Wazuh) | Wazuh SIEM, attack simulation, detection, MITRE ATT&CK |
+
+**Erfan Nayeb Aghaei** · Bochum, Germany · [LinkedIn](https://www.linkedin.com/in/erfan-nayeb-aghaei/) · [GitHub](https://github.com/erfannayeb)
